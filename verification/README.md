@@ -15,3 +15,23 @@ python3 verification/check_readout.py
 | Inversion | Exercises both pilot regimes, three gains, both polarization signs, and the maximally mixed case. Adds signed perturbations directly to the population moments and checks the resulting polarization error. |
 
 The checks cover finite instances in floating point. The [scientific account](../science/README.md) gives the guarantees for arbitrary admissible block widths, adaptive measurements, and statistical sampling.
+
+## drifting-detector
+
+[Proof](../science/drifting-detector.md) · [Script](check_drifting_detector.py)
+
+Two diagonal signs per call, polarization one quarter. The direct or parity setting and the output flip are private until after each report. Enumerate all settings, inputs, flips and reports as rational probabilities, with the next gain and offset chosen from the public history. Check both second-report scores exactly. Also exercise a cancellation offset on each revealed setting and both input signs.
+
+Run with Python 3.11 or later at the repository root, keeping assertions enabled.
+
+```bash
+python3 verification/check_drifting_detector.py
+```
+
+Expected output follows.
+
+```text
+gain 431/768 second scores 431/3072 431/12288
+```
+
+Finite drift tree. It tests the conditional mean identity and the visible-setting obstruction. Uniform concentration for arbitrary histories is an analytic step.

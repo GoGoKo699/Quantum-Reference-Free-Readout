@@ -132,3 +132,7 @@ Estimate both means to accuracy of order $`\epsilon`$ and fit $`(A,B)`$ to the a
 ```
 
 There is no division by an estimated small moment. Hoeffding's inequality yields $`O(\epsilon^{-2}\log(1/\delta))`$ copies. For the converse, fix a detector, and take diagonal source states with polarizations separated by more than $`2\epsilon`$ and both near zero. The relative entropy of the input states is $`O(\epsilon^2)`$ per copy. Data processing and the same testing bound give the matching copy lower bound, even for general collective readout of the input states.
+
+## When the detector can see the circuit choice
+
+An uncalibrated detector may change its gain and offset after every report without increasing the minimax copy order if it cannot see the next randomized setting, while revealing that setting instead can prevent accuracy finer than a constant times 1/√K. See the [derivation and assumptions](drifting-detector.md).

@@ -55,6 +55,12 @@ The [verification guide](verification/README.md) explains the checked identities
 
 The main one-report model uses a memoryless, stationary detector. A report comes from one application of the detector to one output qubit. Classical outcomes may guide later blocks. All source copies, including those used as temporary circuit targets, count toward the budget. The guarantee concerns the state expectation. Detector gain is unidentifiable at the maximally mixed state. The two-report comparison requires conditionally independent readout noise. The [control bounds](science/robustness.md) state the distinct assumptions for circuit depth, small generic errors, and stationary target faults.
 
+## When the detector can see the circuit choice
+
+An uncalibrated detector may change its gain and offset after every report without increasing the minimax copy order if it cannot see the next randomized setting, while revealing that setting instead can prevent accuracy finer than a constant times 1/√K.
+
+[Proof and scope](science/drifting-detector.md) · [Reproduce the calculation](verification/README.md#drifting-detector)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author's self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

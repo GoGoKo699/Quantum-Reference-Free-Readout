@@ -22,3 +22,8 @@
 - [Verification guide](verification/README.md): deterministic finite checks and their coverage. Run `python3 verification/check_readout.py` from the repository root.
 
 The copy budget includes the pilot and all circuit targets. The single-report restriction counts physical detector uses, not the size of a later compressed classical record. The target is state estimation with unknown gain as a nuisance. Independent two-output detector errors give a separate two-report model.
+
+## When the detector can see the circuit choice
+
+- [Argument and assumptions](science/drifting-detector.md) — An uncalibrated detector may change its gain and offset after every report without increasing the minimax copy order if it cannot see the next randomized setting, while revealing that setting instead can prevent accuracy finer than a constant times 1/√K.
+- [Finite example](verification/check_drifting_detector.py) — Finite drift tree. It tests the conditional mean identity and the visible-setting obstruction. Uniform concentration for arbitrary histories is an analytic step.
