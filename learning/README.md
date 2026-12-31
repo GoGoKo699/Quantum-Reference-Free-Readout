@@ -7,3 +7,9 @@ An unknown qubit arrives repeatedly, and the only detector reports one noisy sig
 3. Follow the [30 milestones](MILESTONES.md) from the detector model through the circuit construction, matching lower bound, and two-report comparison. Return to the [worked examples](WORKED_EXAMPLES.md) where the map links them. Use [temporal parity](../science/temporal-parity.md) at M26 to compare two independent reports with a correlated pair.
 
 The [scientific account](../science/README.md) gives the precise model, the minimax proof and the control-error analysis. The [verification guide](../verification/README.md) describes the checks for the circuit identities and finite examples.
+
+## When the detector can see the circuit choice
+
+Write the conditional expectation of a randomized sign when the detector chooses its gain before the coin toss. Which cancellation fails if the detector sees the setting first?
+
+[Starting result](../science/minimax.md) · [Solution](../science/drifting-detector.md) · [Finite example](../verification/check_drifting_detector.py)
