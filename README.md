@@ -61,6 +61,12 @@ An uncalibrated detector may change its gain and offset after every report witho
 
 [Proof and scope](science/drifting-detector.md) · [Reproduce the calculation](verification/README.md#drifting-detector)
 
+## A sharp gain threshold for public controls
+
+With fully visible controls and adversarial affine response, the gain floor must exceed two thirds for consistency, above which the optimal accuracy floor has order one over the square root of block size.
+
+[Derivation and scope](science/visible-controls.md) · [Worked example](learning/WORKED_EXAMPLES.md#visible-controls) · [Finite check](verification/check_visible_controls.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author's self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

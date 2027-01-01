@@ -35,3 +35,9 @@ gain 431/768 second scores 431/3072 431/12288
 ```
 
 Finite drift tree. It tests the conditional mean identity and the visible-setting obstruction. Uniform concentration for arbitrary histories is an analytic step.
+
+## A sharp gain threshold for public controls
+
+[Proof](../science/visible-controls.md)
+
+Run `python3 verification/check_visible_controls.py` from the repository root using Python 3.10 or later. The test builds balanced reversible decision functions by explicit binomial counts and checks separation of the two detector response intervals. The final line is `OK`. The finite test illustrates the argument. The general guarantee follows from the proof.
