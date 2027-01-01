@@ -15,3 +15,7 @@ The core result estimates an unknown Pauli expectation uniformly, including at t
 ## When the detector can see the circuit choice
 
 An uncalibrated detector may change its gain and offset after every report without increasing the minimax copy order if it cannot see the next randomized setting, while revealing that setting instead can prevent accuracy finer than a constant times 1/√K. [Proof](drifting-detector.md) · [Calculation](../verification/check_drifting_detector.py)
+
+## [A sharp gain threshold for public controls](visible-controls.md)
+
+With fully visible controls and adversarial affine response, the gain floor must exceed two thirds for consistency, above which the optimal accuracy floor has order one over the square root of block size.

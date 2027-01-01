@@ -51,3 +51,13 @@ If the two biases are scaled down together in proportion to a target error $`\ep
 On the same pair of input copies, the ideal CNOT output signs are $`x_1`$ and $`x_1x_2`$. Their product is $`x_2`$, with mean $`z`$. Read both outputs, use an independent offset echo on each, and keep both report values. The mean of the first corrected report is $`A=bz`$. Conditional independence of the detector reports given the ideal signs makes the corrected report product have expectation $`B=b^2z`$. In the two examples above, $`A`$ is 0.12 in both cases, while $`B`$ is 0.072 in A and 0.048 in B.
 
 For nonzero $`z`$, recover it with $`A^2/B`$. The allowed moments satisfy $`B=bA`$, so the ratio extends to zero with bounded sensitivity on this set when $`b\ge b_{\min}>0`$. Fitting empirical moments to the allowed set therefore requires precision of order $`\epsilon`$ in each moment to estimate $`z`$ to that precision. This comparison uses two physical detector calls within each two-copy block, even if you store only their product after the run. [Two-report comparison](../science/minimax.md)
+
+<a name="visible-controls"></a>
+
+## A sharp gain threshold for public controls
+
+Could a perfect source and a maximally mixed one give the same data when the detector gain is two thirds? Consider first a setting producing mean one on the perfect source.
+
+**Solution.** Use offset −1/3 on that source and +1/3 on the mixed source. Both reported means become 1/3. Scaling the two offsets by the perfect source's ideal mean handles every other setting as well.
+
+[Full argument](../science/visible-controls.md) · [Check the calculation](../verification/check_visible_controls.py)

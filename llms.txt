@@ -27,3 +27,7 @@ The copy budget includes the pilot and all circuit targets. The single-report re
 
 - [Argument and assumptions](science/drifting-detector.md) — An uncalibrated detector may change its gain and offset after every report without increasing the minimax copy order if it cannot see the next randomized setting, while revealing that setting instead can prevent accuracy finer than a constant times 1/√K.
 - [Finite example](verification/check_drifting_detector.py) — Finite drift tree. It tests the conditional mean identity and the visible-setting obstruction. Uniform concentration for arbitrary histories is an analytic step.
+
+A sharp gain threshold for public controls
+With fully visible controls and adversarial affine response, the gain floor must exceed two thirds for consistency, above which the optimal accuracy floor has order one over the square root of block size.
+Read science/visible-controls.md for the proof, learning/WORKED_EXAMPLES.md for the exercise and verification/README.md for the check.
